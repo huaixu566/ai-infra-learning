@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build & Profiling outputs
+build/
+dist/
+*.egg-info/
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.prof
+
+# Data & Checkpoints (avoid committing large weights/datasets)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*.onnx
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
